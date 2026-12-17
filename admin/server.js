@@ -14,7 +14,7 @@ const dotenv = require('dotenv');
 dotenv.config({ path: path.join(__dirname, '../backend/.env') });
 
 const app = express();
-const PORT = process.env.ADMIN_PORT || 4000;
+const PORT = process.env.PORT || process.env.ADMIN_PORT || 4000;
 const BACKEND_URL = process.env.BACKEND_URL || 'http://localhost:5000';
 
 // Configure EJS Template Engine
